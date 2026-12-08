@@ -197,7 +197,7 @@ jobs:
       - name: Devfab report upload
         if: always()
         continue-on-error: true
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: devfab-ci-result-${{ github.run_attempt }}
           path: ${{ runner.temp }}/devfab/devfab-ci-result.json
